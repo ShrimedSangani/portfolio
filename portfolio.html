@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shrimed Sangani - Engineering Portfolio</title>
+
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <a href="#" class="logo">Portfolio.</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active" style="--i:1;">Home</a>
+            <a href="#about" style="--i:2;">About</a>
+            <a href="#services" style="--i:3;">Research</a>
+            <a href="#portfolio" style="--i:4;">Projects</a>
+            <a href="#courses" style="--i:5;">Robotics Courses</a>
+            <a href="#contact" style="--i:6;">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Shrimed Sangani</h1>
+            <h3>And I'm a <span class="multiple-text"></span></h3>
+            <p>Aspiring Robotics PhD Candidate.</p>
+
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/shrimedsangani/" target="_blank" style="--i:7;"><i
+                        class='bx bxl-linkedin'></i></a>
+                <a href="mailto:shrimed.sangani@gmail.com" style="--i:8;"><i class='bx bxs-envelope'></i></a>
+            </div>
+
+            <a href="https://docs.google.com/document/d/1EvvgFLQ-_IwKriB6oSjlZ9qEgTxlpFOsSd8qTNjqojM/edit?tab=t.0"
+                class="btn" target="_blank">Download CV</a>
+        </div>
+
+        <div class="hexagon-wrapper">
+            <div class="hexagon-bg"></div>
+            <div class="hexagon-img-box">
+                <img src="profilepic.jpg" alt="Shrimed Sangani">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="profilepic.jpg" alt="About Me">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Academic Background</h3>
+            <p>I am an undergraduate student at Rutgers University conducting robotics research in Professor Kostas
+                Bekris’ lab (PRACSYS Group). I aim to pursue a PhD in a reputable robotics lab where I can develop
+                innovative perception and motion planning algorithms that advance autonomous systems.</p>
+
+            <!-- Added some structure for the education details to match the new style if needed, or keep simple -->
+            <p>
+                <strong>Education:</strong> Rutgers University - New Brunswick<br>
+                <strong>Degree:</strong> B.S. in Mechanical Engineering<br>
+                <strong>Minor:</strong> Computer Science<br>
+                <strong>Graduation:</strong> 2026
+            </p>
+
+            <a href="#services" class="btn">View Research</a>
+        </div>
+    </section>
+
+    <!-- Services / Research Section -->
+    <section class="services" id="services">
+        <h2 class="heading">My <span>Research</span></h2>
+
+        <div class="services-container">
+            <div class="services-box"
+                style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('tensegrity_robot.jpg') center/cover no-repeat; color: #fff; position: relative;">
+                <span
+                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00;">2024-Present</span>
+                <i class="fa-solid fa-file-lines" style="color: #0ef;"></i>
+                <h3 style="color: #fff;">Tensegrity Robots</h3>
+                <p style="color: #ddd;">State and Trajectory Estimation.</p>
+                <a href="tensegrity-robots.html" class="btn">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Projects Section -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+
+        <div class="portfolio-container">
+            <div class="portfolio-box" style="position: relative;">
+                <span
+                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00; z-index: 10;">Fall
+                    2024</span>
+                <img src="RoboticCanoeCover.png" alt="Robotic Canoe">
+                <div class="portfolio-layer">
+                    <h4>Robotic Canoe</h4>
+                    <a href="robotic-canoe.html" class="read-more-btn">Read More</a>
+                </div>
+            </div>
+
+            <div class="portfolio-box" style="position: relative;">
+                <span
+                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00; z-index: 10;">Spring
+                    2025</span>
+                <img src="vibrationControlCover.png" alt="Vibration Control on Drone Mounted Camera">
+                <div class="portfolio-layer">
+                    <h4>Vibration Control on Drone Mounted Camera</h4>
+                    <a href="vibration-control.html" class="read-more-btn">Read More</a>
+                </div>
+            </div>
+
+            <div class="portfolio-box" style="position: relative;">
+                <span
+                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00; z-index: 10;">Summer
+                    2024</span>
+                <img src="treaResults.png" alt="TREA Fixture (Internship)">
+                <div class="portfolio-layer">
+                    <h4>TREA Fixture (Internship)</h4>
+                    <a href="trea-fixture.html" class="read-more-btn">Read More</a>
+                </div>
+            </div>
+
+            <!-- Courses Section integrated as Portfolio items or separate? 
+                 The user had a separate "Courses" section. I'll add it as another section below or integrate.
+                 For now, let's keep it simple and maybe add a Courses section if requested, 
+                 but the video usually has Services/Portfolio. I'll stick to the video structure 
+                 but I can add the Courses section back if needed. 
+                 Actually, I'll add a Courses section following the same "Services" style pattern.
+            -->
+        </div>
+    </section>
+
+    <!-- Courses Section (Custom Addition to match style) -->
+    <section class="services" id="courses">
+        <h2 class="heading">Robotics <span>Courses</span></h2>
+
+        <div class="services-container">
+            <div class="services-box"
+                style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('computationalRoboticsCover.jpg') center/cover no-repeat; color: #fff; position: relative;">
+                <span
+                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00;">Fall
+                    2025</span>
+                <i class="fa-solid fa-graduation-cap" style="color: #0ef;"></i>
+                <h3 style="color: #fff;">Computational Robotics</h3>
+                <a href="computational-robotics.html" class="btn">Read More</a>
+            </div>
+
+            <div class="services-box"
+                style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('machineLearning.png') center/cover no-repeat; color: #fff; position: relative;">
+                <span
+                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00;">Spring
+                    2026</span>
+                <i class="fa-solid fa-graduation-cap" style="color: #0ef;"></i>
+                <h3 style="color: #fff;">Machine Learning</h3>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <p class="contact-intro" style="font-weight: bold; margin-bottom: 2rem; font-size: 2.2rem; text-align: center;">
+            Feel free to reach out
+            to me if you are
+            recruiting for free/paid robotics research roles, or simply want to talk about exciting, new work in
+            robotics. Looking forward to connect!</p>
+
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+            </div>
+            <div class="input-box">
+                <input type="text" placeholder="Email Subject" style="width: 100%;">
+            </div>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn">
+            <div class="contact-icons" style="display: flex; justify-content: center; gap: 2rem; margin-top: 2rem;">
+                <a href="https://www.linkedin.com/in/shrimed-sangani" target="_blank"
+                    style="font-size: 3rem; color: #0077b5; transition: 0.3s;"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:shrimed.sangani@gmail.com" style="font-size: 3rem; color: #ea4335; transition: 0.3s;"><i
+                        class="fa-solid fa-envelope"></i></a>
+            </div>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2025 Shrimed Sangani | All Rights Reserved.</p>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- Scroll Reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- Typed JS -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
