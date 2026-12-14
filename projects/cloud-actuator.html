@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Moving-Cloud Linear Actuator | Shrimed Sangani</title>
+  <meta name="description" content="Two stepper-driven slider-crank mechanisms that moved clouds across an exhibition scene, 8 hours a day for a week.">
+  <meta name="theme-color" content="#f4ede1">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Moving-Cloud Linear Actuator | Shrimed Sangani">
+  <meta property="og:description" content="Two stepper-driven slider-crank mechanisms that moved clouds across an exhibition scene, 8 hours a day for a week.">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/project.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-wrap">
+      <div class="nav-bar">
+        <a href="../index.html" class="brand" aria-label="Shrimed Sangani, home"><span class="brand-dot">SS</span>Shrimed Sangani</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+        <nav class="nav-links" id="nav-links" aria-label="Primary">
+          <a href="../index.html#work">Projects</a>
+          <a href="../index.html#roadmap">My Journey</a>
+          <a href="../index.html#about">About</a>
+          <a href="../assets/Shrimed_Sangani_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="../index.html#contact" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="pj">
+    <div class="wrap">
+      <section class="p-head">
+        <a class="back fade f1" href="../index.html#work">← All projects</a>
+        <h1 class="p-title split">Moving-Cloud Linear Actuator</h1>
+        <div class="p-meta three fade f3"><div><small>Organization</small><span>Atmiya Care Charities (Nonprofit)</span></div><div><small>When</small><span>Fall 2026</span></div><div><small>Tools</small><span>Arduino · SolidWorks · CadQuery · 3D printing</span></div></div>
+        <nav class="p-tabs fade f4" aria-label="On this page">
+          <a href="#overview"><span>01</span>Overview</a>
+          <a href="#how"><span>02</span>How I built it</a>
+          <a href="#result"><span>03</span>Result</a>
+        </nav>
+      </section>
+
+      <section class="p-sec" id="overview">
+        <div class="p-sec-head rv"><span class="p-sec-num">01</span><h2>Project overview</h2></div>
+        <p class="overview-text rv">I designed and built two <span class="hl">Arduino-controlled mechanisms to move decorative clouds</span> across an exhibition display, providing 8 inches of travel within a 20-inch space.</p>
+      </section>
+
+      <section class="p-sec" id="how">
+        <div class="p-sec-head rv"><span class="p-sec-num">02</span><h2>How I built it</h2></div>
+        <div class="story" id="story">
+          <div class="story-line"><i id="story-progress"></i></div>
+          <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3>Designed and printed the mechanism</h3>
+              <p>I designed a <b>slider-crank mechanism</b> to convert motor rotation into horizontal cloud movement. I then simulated the mechanism in <b>Python/CadQuery</b> to check its motion and component clearances. Finally, I <b>3D-printed</b> the links, rail, guides, motor mounts, and cloud holders.</p></div>
+          </div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-body duo">
+              <div class="duo-half">
+                <h3>Started with a TT gear motor</h3>
+              <p>It drove the linkage successfully, but the clouds moved too quickly.</p><div class="verdict bad">✕ Too fast</div>
+                <div class="step-media"><figure><div class="frame dark sq"><video data-autoplay muted loop playsinline controls preload="none" poster="../assets/img/clouds-v1-tt-motor-sq-poster.jpg"><source src="../assets/video/clouds-v1-tt-motor-sq.mp4" type="video/mp4"></video></div></figure></div>
+              </div>
+              <div class="duo-half">
+                <h3>Added a speed controller</h3>
+              <p>The motor ran slower, but the motion was still too fast. Without <b>position feedback</b>, I couldn’t control its stopping position reliably.</p><div class="verdict bad">✕ Still too fast, no position control</div>
+                <div class="step-media"><figure><div class="frame dark sq"><video data-autoplay muted loop playsinline controls preload="none" poster="../assets/img/clouds-v2-tt-speed-control-sq-poster.jpg"><source src="../assets/video/clouds-v2-tt-speed-control-sq.mp4" type="video/mp4"></video></div></figure></div>
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3>Tried a stepper motor from an Arduino kit</h3>
+              <p>It offered better control over the rotation angle but lacked the <b>torque</b> to drive the linkage reliably.</p><div class="verdict bad">✕ Not enough torque</div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">04</div>
+            <div class="step-body split wide">
+              <div class="step-text">
+              <h3>Built and refined the final system</h3>
+              <p>I paired <b>NEMA 17 steppers</b> with <b>TMC2209 drivers</b> and programmed one <b>Arduino Mega</b> to coordinate both mechanisms with adjustable movement times and pauses. Physical testing helped me improve shaft grip, bracket alignment, and slider clearance. I also added <b>home-position switches</b> for synchronization and <b>LED lighting</b> inside the clouds.</p><div class="verdict good">✓ This one worked</div>
+              </div>
+              <div class="step-media"><figure><div class="frame dark"><video data-autoplay muted loop playsinline controls preload="none" poster="../assets/img/clouds-closeup-poster.jpg"><source src="../assets/video/clouds-closeup.mp4" type="video/mp4"></video></div><figcaption class="cap">The final mechanism up close.</figcaption></figure><figure><div class="frame"><img src="../assets/img/clouds-electronics.jpg" alt="Both mechanisms with the Arduino Mega and drivers" loading="lazy"></div><figcaption class="cap">Electronics (Arduino Mega 2560, NEMA 17 stepper motors, TMC2209 motor drivers)</figcaption></figure></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="p-sec" id="result">
+        <div class="p-sec-head rv"><span class="p-sec-num">03</span><h2>Result</h2></div>
+        <div class="kpis three res-kpis rv"><div class="kpi"><b>56 <em>h</em></b><span>reliable operation, 8 hours a day for a week</span></div><div class="kpi"><b>~6,700</b><span>motion cycles of 30 seconds</span></div><div class="kpi"><b>2,000<em>+</em></b><span>visitors, alongside the Robotic Canoe</span></div></div>
+        <div class="result-hero even rv"><figure><div class="frame dark"><video data-autoplay muted loop playsinline controls preload="none" poster="../assets/img/clouds-exhibition-poster.jpg"><source src="../assets/video/clouds-exhibition.mp4" type="video/mp4"></video></div><figcaption class="cap">Both mechanisms running at the exhibition.</figcaption></figure><figure><div class="frame dark"><video data-autoplay muted loop playsinline controls preload="none" poster="../assets/img/clouds-final-led-poster.jpg"><source src="../assets/video/clouds-final-led.mp4" type="video/mp4"></video></div><figcaption class="cap">The final display with LED-lit clouds.</figcaption></figure></div>
+      </section>
+
+      <div class="next">
+        <div><small>Next project</small><a class="big" href="swerve-drive.html">Senior Capstone Project: Differential Swerve Drive →</a></div>
+        <a class="btn btn-light" href="../index.html#work">All projects</a>
+      </div>
+    </div>
+  </main>
+  <footer class="p-foot"><div class="wrap"><span>© 2026 Shrimed Sangani</span><a href="mailto:shrimed.sangani@gmail.com">shrimed.sangani@gmail.com</a><a href="../index.html">Home</a></div></footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

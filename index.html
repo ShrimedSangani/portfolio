@@ -1,231 +1,246 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shrimed Sangani - Engineering Portfolio</title>
-
-    <!-- Boxicons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shrimed Sangani | Robotics</title>
+  <meta name="description" content="Shrimed Sangani: incoming MSE Robotics student at the University of Pennsylvania, Rutgers Mechanical Engineering '26. Robotics projects, roadmap and contact.">
+  <meta name="author" content="Shrimed Sangani">
+  <meta name="theme-color" content="#f4ede1">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shrimed Sangani | Robotics">
+  <meta property="og:description" content="Incoming MSE Robotics student at UPenn. Robotics projects, each told as a story.">
+  <meta property="og:url" content="https://shrimedsangani.github.io/portfolio/">
+  <meta property="og:image" content="https://shrimedsangani.github.io/portfolio/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://shrimedsangani.github.io/portfolio/">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
+<body class="home6">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-bar" id="scroll-bar" aria-hidden="true"></div>
 
-<body>
+  <!-- ================= NAV ================= -->
+  <header class="nav6" id="nav6">
+    <div class="wrap nav6-bar">
+      <a class="logo6" href="#home" aria-label="Shrimed Sangani, back to top">Shrimed Sangani
+        <svg class="logo-gear" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.6 2h2.8l.5 2.6c.6.2 1.2.5 1.7.8l2.2-1.5 2 2-1.5 2.2c.3.5.6 1.1.8 1.7l2.6.5v2.8l-2.6.5c-.2.6-.5 1.2-.8 1.7l1.5 2.2-2 2-2.2-1.5c-.5.3-1.1.6-1.7.8l-.5 2.6h-2.8l-.5-2.6c-.6-.2-1.2-.5-1.7-.8l-2.2 1.5-2-2 1.5-2.2c-.3-.5-.6-1.1-.8-1.7L2 13.4v-2.8l2.6-.5c.2-.6.5-1.2.8-1.7L3.9 6.2l2-2 2.2 1.5c.5-.3 1.1-.6 1.7-.8zM12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg>
+      </a>
+      <nav class="links6" id="nav-links" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#roadmap">My Journey</a>
+        <a class="m-only" href="#contact">Contact</a>
+      </nav>
+      <div class="nav6-right">
+        <a class="pill6 pill-yellow nav-cta6" href="#contact">Contact <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <button class="burger6" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
 
-    <!-- Header Section -->
-    <header class="header">
-        <a href="#" class="logo">Portfolio.</a>
-
-        <i class='bx bx-menu' id="menu-icon"></i>
-
-        <nav class="navbar">
-            <a href="#home" class="active" style="--i:1;">Home</a>
-            <a href="#about" style="--i:2;">About</a>
-            <a href="#research" style="--i:3;">Research</a>
-            <a href="#projects" style="--i:4;">Projects</a>
-            <a href="#courses" style="--i:5;">Robotics Courses</a>
-            <a href="#contact" style="--i:6;">Contact</a>
-        </nav>
-    </header>
-
-    <!-- Home Section -->
-    <section class="home" id="home">
-        <div class="home-content">
-            <h3>Hello, It's Me</h3>
-            <h1>Shrimed Sangani</h1>
-            <h3>And I'm a <span class="multiple-text"></span></h3>
-            <p>Passionate about Robotics</p>
-
-            <div class="social-media">
-                <a href="https://www.linkedin.com/in/shrimedsangani/" target="_blank" style="--i:7;"><i
-                        class='bx bxl-linkedin'></i></a>
-                <a href="mailto:shrimed.sangani@gmail.com" style="--i:8;"><i class='bx bxs-envelope'></i></a>
-            </div>
-
-            <a href="https://docs.google.com/document/d/1EvvgFLQ-_IwKriB6oSjlZ9qEgTxlpFOsSd8qTNjqojM/edit?tab=t.0"
-                class="btn" target="_blank">Download CV</a>
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero hero6" id="home">
+      <div class="wrap hero6-grid">
+        <div class="hero6-copy">
+          <p class="label6 fade f1">Aspiring robotics engineer <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 17l3.5-1 9-9-2.5-2.5-9 9zM12 6l2.5 2.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></p>
+          <h1 class="name6" aria-label="Shrimed Sangani"><span class="ln" data-chars>Shrimed</span><span class="ln ln2"><span data-chars>Sangani</span>
+          </span></h1>
+                    <h2 class="headline6 fade f3">Incoming Master's Student In Robotics At <span class="hl-uni">The University Of Pennsylvania</span></h2>
+          <div class="wdg-row fade f4">
+            <a class="wdg wdg-yellow" data-tilt href="assets/Shrimed_Sangani_Resume.pdf" target="_blank" rel="noopener">
+              <span class="wdg-ico"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="wdg-txt"><small>Download</small><b>Resume</b></span>
+              <span class="wdg-go" aria-hidden="true">↓</span>
+            </a>
+            <a class="wdg wdg-dark" data-tilt href="https://github.com/shrimedsangani" target="_blank" rel="noopener">
+              <span class="wdg-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.42c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.27 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></span>
+              <span class="wdg-txt"><small>Code</small><b>GitHub</b></span>
+              <span class="wdg-go" aria-hidden="true">↗</span>
+            </a>
+            <a class="wdg wdg-light" data-tilt href="https://www.linkedin.com/in/shrimedsangani/" target="_blank" rel="noopener">
+              <span class="wdg-ico li"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.33-.03-3.05-1.86-3.05-1.86 0-2.14 1.45-2.14 2.95V21H9z"/></svg></span>
+              <span class="wdg-txt"><small>Connect</small><b>LinkedIn</b></span>
+              <span class="wdg-go" aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
-
-        <div class="hexagon-wrapper">
-            <div class="hexagon-bg"></div>
-            <div class="hexagon-img-box">
-                <img src="images/profilepic.jpg" alt="Shrimed Sangani">
-            </div>
+        <div class="hero6-art" id="hero-art"><div class="art3d">
+          <span class="slab" aria-hidden="true"></span>
+          <svg class="burst" viewBox="0 0 110 40" fill="none" aria-hidden="true"><path d="M4 36Q55 14 106 36" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M20.6 24.8L17.0 15.5 M37.8 21.2L35.9 11.4 M55.0 20.0L55.0 10.0 M72.2 21.2L74.1 11.4 M89.4 24.8L93.0 15.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+          <svg class="burst2" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M2.5 2.5 13 12 2.5 21.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <figure class="photo6"><img src="assets/img/profile-studio.jpg" alt="Portrait of Shrimed Sangani" width="682" height="1024"></figure>
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <a class="otw-big" href="#contact"><span class="otw-ring" aria-hidden="true"><i></i></span><span class="otw-txt"><small>Status</small><b>Open to work</b></span></a></div>
         </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="about-img">
-            <img src="images/profilepic.jpg" alt="About Me">
-        </div>
+    <div class="ticker" aria-label="Skills"><div class="ticker-track">
+      <span>NVIDIA Isaac Sim</span><i>✻</i><span>ROS 2</span><i>✻</i><span>Ubuntu / Linux</span><i>✻</i><span>RViz</span><i>✻</i><span>Gazebo</span><i>✻</i><span>Sensor Fusion</span><i>✻</i><span>Python</span><i>✻</i><span>C++</span><i>✻</i><span>MATLAB</span><i>✻</i><span>Java</span><i>✻</i><span>SolidWorks</span><i>✻</i><span>ANSYS</span><i>✻</i><span>Arduino</span><i>✻</i><span>3D Printing</span><i>✻</i><span>Soldering</span><i>✻</i><span>Product Data Management</span><i>✻</i>
+      <span aria-hidden="true">NVIDIA Isaac Sim</span><i>✻</i><span aria-hidden="true">ROS 2</span><i>✻</i><span aria-hidden="true">Ubuntu / Linux</span><i>✻</i><span aria-hidden="true">RViz</span><i>✻</i><span aria-hidden="true">Gazebo</span><i>✻</i><span aria-hidden="true">Sensor Fusion</span><i>✻</i><span aria-hidden="true">Python</span><i>✻</i><span aria-hidden="true">C++</span><i>✻</i><span aria-hidden="true">MATLAB</span><i>✻</i><span aria-hidden="true">Java</span><i>✻</i><span aria-hidden="true">SolidWorks</span><i>✻</i><span aria-hidden="true">ANSYS</span><i>✻</i><span aria-hidden="true">Arduino</span><i>✻</i><span aria-hidden="true">3D Printing</span><i>✻</i><span aria-hidden="true">Soldering</span><i>✻</i><span aria-hidden="true">Product Data Management</span><i>✻</i>
+    </div></div>
 
-        <div class="about-content">
-            <h2 class="heading">About <span>Me</span></h2>
-            <h3>Academic Background</h3>
-            <p>I am an undergraduate student at Rutgers University conducting robotics research in Professor Kostas
-                Bekris’ lab (PRACSYS Group). I aim to pursue a PhD in a reputable robotics lab where I can develop
-                innovative perception and motion planning algorithms that advance autonomous systems.</p>
+    <!-- ================= ABOUT (dark) ================= -->
+    <section class="about6" id="about">
+      <div class="wrap about6-grid">
+        <figure class="about-photo rv" aria-label="Photo coming soon">
+          <img src="assets/img/about.jpg" alt="Shrimed at work" loading="lazy" onerror="this.remove()">
+          <span class="ph-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h3l2-3h6l2 3h3v13H4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="4" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        </figure>
 
-            <!-- Added some structure for the education details to match the new style if needed, or keep simple -->
-            <p>
-                <strong>Education:</strong> Rutgers University - New Brunswick<br>
-                <strong>Degree:</strong> B.S. in Mechanical Engineering<br>
-                <strong>Minor:</strong> Computer Science<br>
-                <strong>Graduation:</strong> 2026
-            </p>
+        <div class="about6-copy">
+          <h2 class="h6 light about-title rv">About <span class="me">Me</span></h2>
+          <p class="about-intro rv">I am a Mechanical Engineering graduate from Rutgers University with a minor in Computer Science and an incoming master's student in Robotics at the University of Pennsylvania. My interests lie in robot perception, motion planning, and autonomous systems. Currently, I am seeking entry-level opportunities at robotics companies/startups.</p>
 
-            <a href="#research" class="btn">View Research</a>
-        </div>
+          <div class="bento two">
+            <div class="bw bw-yellow edu rv">
+              <div class="bw-top"><span class="bw-inst">Rutgers University</span><span class="bw-logo"><img src="assets/img/rutgers-logo.png" alt="Rutgers University" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()"><svg class="uni-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20.5h18"/></svg></span></div>
+              <b>B.S. in Mechanical Engineering</b>
+              <span class="bw-s">Minor in Computer Science</span>
+              <span class="bw-pills"><span class="bw-date">May 2026</span><span class="bw-summa">Summa Cum Laude</span></span>
+            </div>
+            <div class="bw bw-rust edu rv">
+              <div class="bw-top"><span class="bw-inst">University of Pennsylvania</span><span class="bw-logo"><img src="assets/img/penn-logo.png" alt="University of Pennsylvania" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()"><svg class="uni-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20.5h18"/></svg></span></div>
+              <b>M.S.E. in Robotics</b>
+              <span class="bw-s">&nbsp;</span>
+              <span class="bw-pills"><span class="bw-date">Starting Fall 2027</span></span>
+            </div>
+          </div>
     </section>
 
-    <!-- Services / Research Section -->
-    <section class="services" id="research">
-        <h2 class="heading">My <span>Research</span></h2>
 
-        <div class="services-container">
-            <div class="services-box"
-                style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/tensegrity_robot.jpg') center/cover no-repeat; color: #fff; position: relative;">
-                <span
-                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00;">2024-Present</span>
-                <i class="fa-solid fa-file-lines" style="color: #0ef;"></i>
-                <h3 style="color: #fff;">Tensegrity Robots</h3>
-                <p style="color: #ddd;">State and Trajectory Estimation.</p>
-                <a href="website/tensegrity-robots.html" class="btn">Read More</a>
-            </div>
+    <!-- ================= JOURNEY / EXPERIENCE (orange) ================= -->
+    <section class="work6" id="work">
+      <div class="wrap work6-grid">
+        <header class="work6-side">
+          <h2 class="h6 split">Projects</h2>
+          <svg class="squiggle rust" viewBox="0 0 120 12" aria-hidden="true"><path d="M2 7c10-6 18-6 28 0s18 6 28 0 18-6 28 0 18 6 30 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          <div class="filters6 rv" role="group" aria-label="Filter projects">
+            <button class="f6 on" data-filter="all" aria-pressed="true">All <sup></sup></button>
+            <button class="f6" data-filter="done" aria-pressed="false"><i class="fdot done" aria-hidden="true"></i>Completed <sup></sup></button>
+            <button class="f6" data-filter="wip" aria-pressed="false"><i class="fdot fd-wip" aria-hidden="true"></i>In progress <sup></sup></button>
+          </div>
+        </header>
+
+        <div class="cards6" id="cards6">
+          <div class="card6 wip6 rv" data-status="wip">
+            <div class="c6-media"><span class="wip6-tag">In progress</span><svg class="wip6-art" viewBox="0 0 200 140" fill="none" aria-hidden="true"><path d="M40 125h60M70 125V95l30-30 40 10" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="95" r="6" fill="currentColor"/><circle cx="100" cy="65" r="6" fill="currentColor"/><path d="M140 75l10-8M140 75l12 4" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="150" y="100" width="22" height="22" rx="3" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 4"/></svg><span class="c6-res">2026</span></div>
+            <div class="c6-foot"><div><h3>Franka Panda Pick-and-Place</h3></div></div>
+          </div>
+          <div class="card6 wip6 rv" data-status="wip">
+            <div class="c6-media"><span class="wip6-tag">In progress</span><svg class="wip6-art" viewBox="0 0 200 140" fill="none" aria-hidden="true"><circle cx="20" cy="120" r="6" fill="currentColor"/><circle cx="180" cy="22" r="6" fill="currentColor"/><path d="M20 120 60 98 52 70 96 64 110 40 150 46 180 22" stroke="currentColor" stroke-width="2.5" stroke-dasharray="5 6"/><path d="M60 98 84 112M96 64 70 40M110 40 132 76M150 46 166 80" stroke="currentColor" stroke-width="1.5" opacity=".5"/></svg><span class="c6-res">2026</span></div>
+            <div class="c6-foot"><div><h3>Sampling-Based Motion Planning (RRT*)</h3></div></div>
+          </div>
+          <div class="card6 wip6 rv" data-status="wip">
+            <div class="c6-media"><span class="wip6-tag">In progress</span><svg class="wip6-art" viewBox="0 0 200 140" fill="none" aria-hidden="true"><path d="M30 105c20-55 60-75 100-60s45 55 15 65-70-5-85-20" stroke="currentColor" stroke-width="2.5" stroke-dasharray="5 6"/><circle cx="30" cy="105" r="6" fill="currentColor"/><ellipse cx="150" cy="60" rx="16" ry="9" stroke="currentColor" stroke-width="2" opacity=".6"/><path d="M150 52v16M142 60h16" stroke="currentColor" stroke-width="2"/></svg><span class="c6-res">2026</span></div>
+            <div class="c6-foot"><div><h3>EKF Localization + SLAM</h3></div></div>
+          </div>
+          <a class="card6 rv" data-status="done" href="projects/cloud-actuator.html">
+            <div class="c6-media"><video class="pos-left" data-autoplay muted loop playsinline preload="none" poster="assets/video-home/clouds-poster.jpg"><source src="assets/video-home/clouds.mp4" type="video/mp4"></video><span class="c6-res">2026</span></div>
+            <div class="c6-foot"><div><h3>Moving Cloud Linear Actuator</h3></div><span class="c6-go" aria-hidden="true">↗</span></div>
+          </a>
+          <a class="card6 rv" data-status="done" href="projects/swerve-drive.html">
+            <div class="c6-media"><video data-autoplay muted loop playsinline preload="none" poster="assets/video-home/swerve-poster.jpg"><source src="assets/video-home/swerve.mp4" type="video/mp4"></video><span class="c6-res">2025 – 2026</span></div>
+            <div class="c6-foot"><div><h3>Senior Capstone Project: Differential Swerve Drive</h3></div><span class="c6-go" aria-hidden="true">↗</span></div>
+          </a>
+          <a class="card6 rv" data-status="done" href="projects/tensegrity.html">
+            <div class="c6-media"><video data-autoplay muted loop playsinline preload="none" poster="assets/video-home/tensegrity-poster.jpg"><source src="assets/video-home/tensegrity.mp4" type="video/mp4"></video><span class="c6-res">2024 – 2026</span></div>
+            <div class="c6-foot"><div><h3>PRACSYS Lab Research: Tensegrity Robot</h3></div><span class="c6-go" aria-hidden="true">↗</span></div>
+          </a>
+          <a class="card6 rv" data-status="done" href="projects/vibration-control.html">
+            <div class="c6-media dark"><img src="assets/img/vibration-cover.png" alt="Modal deformation of the drone frame in ANSYS" loading="lazy"><span class="c6-res">2025</span></div>
+            <div class="c6-foot"><div><h3>Drone Vibration Control</h3></div><span class="c6-go" aria-hidden="true">↗</span></div>
+          </a>
+          <a class="card6 rv" data-status="done" href="projects/robotic-canoe.html">
+            <div class="c6-media"><video data-autoplay muted loop playsinline preload="none" poster="assets/video-home/canoe-poster.jpg"><source src="assets/video-home/canoe.mp4" type="video/mp4"></video><span class="c6-res">2024</span></div>
+            <div class="c6-foot"><div><h3>Robotic Canoe</h3></div><span class="c6-go" aria-hidden="true">↗</span></div>
+          </a>
+          <a class="card6 rv" data-status="done" href="projects/trea-fixture.html">
+            <div class="c6-media"><img src="assets/img/trea-prototypes.png" alt="Printed fixture prototypes" loading="lazy"><span class="c6-res">2024</span></div>
+            <div class="c6-foot"><div><h3>Internship: TREA Assembly Fixture</h3></div><span class="c6-go" aria-hidden="true">↗</span></div>
+          </a>
         </div>
+      </div>
     </section>
 
-    <!-- Portfolio / Projects Section -->
-    <section class="portfolio" id="projects">
-        <h2 class="heading">Latest <span>Projects</span></h2>
 
-        <div class="portfolio-container">
-            <div class="portfolio-box" style="position: relative;">
-                <span
-                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00; z-index: 10;">Fall
-                    2024</span>
-                <img src="images/RoboticCanoeCover.PNG" alt="Robotic Canoe">
-                <div class="portfolio-layer">
-                    <h4>Robotic Canoe</h4>
-                    <a href="website/robotic-canoe.html" class="read-more-btn">Read More</a>
-                </div>
-            </div>
-
-            <div class="portfolio-box" style="position: relative;">
-                <span
-                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00; z-index: 10;">Spring
-                    2025</span>
-                <img src="images/vibrationControlCover.png" alt="Vibration Control on Drone Mounted Camera">
-                <div class="portfolio-layer">
-                    <h4>Vibration Control on Drone Mounted Camera</h4>
-                    <a href="website/vibration-control.html" class="read-more-btn">Read More</a>
-                </div>
-            </div>
-
-            <div class="portfolio-box" style="position: relative;">
-                <span
-                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00; z-index: 10;">Summer
-                    2024</span>
-                <img src="images/treaResults.png" alt="TREA Fixture (Internship)">
-                <div class="portfolio-layer">
-                    <h4>TREA Fixture (Internship)</h4>
-                    <a href="website/trea-fixture.html" class="read-more-btn">Read More</a>
-                </div>
-            </div>
-
-            <!-- Courses Section integrated as Portfolio items or separate? 
-                 The user had a separate "Courses" section. I'll add it as another section below or integrate.
-                 For now, let's keep it simple and maybe add a Courses section if requested, 
-                 but the video usually has Services/Portfolio. I'll stick to the video structure 
-                 but I can add the Courses section back if needed. 
-                 Actually, I'll add a Courses section following the same "Services" style pattern.
-            -->
+    <!-- ================= PROJECTS ================= -->
+    <section class="road6" id="roadmap">
+      <div class="wrap">
+        <div class="road6-head">
+          <h2 class="h6 light journey-title split">My Journey</h2>
+          <div class="legend rv" aria-hidden="true"><span><i style="background:var(--paper)"></i>Education</span><span><i style="background:var(--yellow)"></i>Industry</span><span><i style="background:var(--dark)"></i>Research</span></div>
         </div>
+
+        <div class="gantt" id="gantt" role="list" aria-label="Timeline 2022 to 2027">
+          <div class="g-years" aria-hidden="true"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span><span class="g-next">2027</span></div>
+          <div class="g-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+          <div class="g-bar g-cream" style="--s:1;--e:6;--r:2;--d:0s" role="listitem">
+            <span class="g-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg></span>
+            <div class="g-txt"><b>Rutgers University</b><span>B.S. Mechanical Engineering</span><span>Minor in Computer Science</span></div>
+            <span class="g-badge">Summa Cum Laude</span>
+            <span class="g-when">2022 – 2026</span>
+          </div>
+
+          <div class="g-bar g-yellow" style="--s:3;--e:4;--r:3;--d:.25s" role="listitem">
+            <span class="g-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18M10.5 12.5v1.5h3v-1.5"/></svg></span>
+            <div class="g-txt"><b>Humanscale</b><span>ME Intern · Summer 2024</span></div>
+          </div>
+
+          <div class="g-bar g-ink" style="--s:3;--e:6;--r:4;--d:.5s" role="listitem">
+            <span class="g-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="2"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16.5h6M2 12v3M22 12v3"/></svg></span>
+            <div class="g-txt"><b>PRACSYS Lab</b><span>Aresty Research Program</span><span>Undergraduate Researcher</span></div>
+            <span class="g-when">2024 – 2026</span>
+          </div>
+
+          <div class="g-bar g-next-bar" style="--s:6;--e:7;--r:5;--d:.75s" role="listitem">
+            <span class="g-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg></span>
+            <div class="g-txt"><b>University of Pennsylvania</b><span>MSE in Robotics · Fall 2027</span></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Courses Section (Custom Addition to match style) -->
-    <section class="services" id="courses">
-        <h2 class="heading">Robotics <span>Courses</span></h2>
 
-        <div class="services-container">
-            <div class="services-box"
-                style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/computationalRoboticsCover.jpg') center/cover no-repeat; color: #fff; position: relative;">
-                <span
-                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00;">Fall
-                    2025</span>
-                <i class="fa-solid fa-graduation-cap" style="color: #0ef;"></i>
-                <h3 style="color: #fff;">Computational Robotics</h3>
-                <a href="website/computational-robotics.html" class="btn">Read More</a>
-            </div>
-
-            <div class="services-box"
-                style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/machineLearning.png') center/cover no-repeat; color: #fff; position: relative;">
-                <span
-                    style="position: absolute; top: 1rem; right: 1rem; background: #FDFBD4; color: #000; padding: 0.7rem 1.4rem; border-radius: 2rem; font-size: 1.5rem; font-weight: 600; box-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00;">Spring
-                    2026</span>
-                <i class="fa-solid fa-graduation-cap" style="color: #0ef;"></i>
-                <h3 style="color: #fff;">Machine Learning</h3>
-                <a href="#" class="btn">Read More</a>
-            </div>
-
+    <!-- ================= CONTACT (dark) ================= -->
+    <section class="contact6" id="contact">
+      <div class="wrap ct6-grid">
+        <div>
+          <a class="otw otw-inline rv" href="mailto:shrimed.sangani@gmail.com"><i aria-hidden="true"></i><span><b>I'm open to work</b></span></a>
+          <h2 class="ct6-big split">Looking for my first <em>robotics</em> role.</h2>
         </div>
+        <div class="ct6-stack">
+          <div class="ct6-card rv">
+            <small>Email me</small>
+            <a class="ct6-mail" href="mailto:shrimed.sangani@gmail.com">shrimed.sangani@gmail.com</a>
+            <div class="ct6-actions">
+              <button class="pill6 pill-dark" id="copy-email" data-email="shrimed.sangani@gmail.com" aria-label="Copy email address">Copy</button>
+              <a class="pill6 pill-yellow" href="mailto:shrimed.sangani@gmail.com">Say hello <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </div>
+          <div class="wdg-row three rv">
+            <a class="wdg wdg-yellow" href="assets/Shrimed_Sangani_Resume.pdf" target="_blank" rel="noopener"><span class="wdg-ico"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wdg-txt"><small>Download</small><b>Resume</b></span></a>
+            <a class="wdg wdg-light" href="https://github.com/shrimedsangani" target="_blank" rel="noopener"><span class="wdg-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.42c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.27 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></span><span class="wdg-txt"><small>Code</small><b>GitHub</b></span></a>
+            <a class="wdg wdg-rust" href="https://www.linkedin.com/in/shrimedsangani/" target="_blank" rel="noopener"><span class="wdg-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.33-.03-3.05-1.86-3.05-1.86 0-2.14 1.45-2.14 2.95V21H9z"/></svg></span><span class="wdg-txt"><small>Connect</small><b>LinkedIn</b></span></a>
+          </div>
+        </div>
+      </div>
+      <div class="wrap foot6-bar">
+        <span class="logo6 light">Shrimed Sangani</span>
+        <nav class="foot6-links" aria-label="Footer"><a href="#about">About</a><a href="#work">Projects</a><a href="#roadmap">My Journey</a><a href="https://www.linkedin.com/in/shrimedsangani/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/shrimedsangani" target="_blank" rel="noopener">GitHub</a></nav>
+        <span class="foot6-copy">© 2026 Shrimed Sangani</span>
+        <a class="to-top" href="#home" aria-label="Back to top">↑</a>
+      </div>
     </section>
+  </main>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <h2 class="heading">Contact <span>Me</span></h2>
-
-        <p class="contact-intro" style="font-weight: bold; margin-bottom: 2rem; font-size: 2.2rem; text-align: center;">
-            Feel free to reach out
-            to me if you are
-            recruiting for free/paid robotics research roles, or simply want to talk about exciting, new work in
-            robotics. Looking forward to connect!</p>
-
-        <form action="#">
-            <div class="input-box">
-                <input type="text" placeholder="Full Name">
-                <input type="email" placeholder="Email Address">
-            </div>
-            <div class="input-box">
-                <input type="text" placeholder="Email Subject" style="width: 100%;">
-            </div>
-            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
-            <input type="submit" value="Send Message" class="btn">
-            <div class="contact-icons" style="display: flex; justify-content: center; gap: 2rem; margin-top: 2rem;">
-                <a href="https://www.linkedin.com/in/shrimed-sangani" target="_blank"
-                    style="font-size: 3rem; color: #0077b5; transition: 0.3s;"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="mailto:shrimed.sangani@gmail.com" style="font-size: 3rem; color: #ea4335; transition: 0.3s;"><i
-                        class="fa-solid fa-envelope"></i></a>
-            </div>
-        </form>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-text">
-            <p>Copyright &copy; 2025 Shrimed Sangani | All Rights Reserved.</p>
-        </div>
-
-        <div class="footer-iconTop">
-            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
-        </div>
-    </footer>
-
-    <!-- Scroll Reveal -->
-    <script src="https://unpkg.com/scrollreveal"></script>
-
-    <!-- Typed JS -->
-    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
-
-    <!-- Custom JS -->
-    <script src="script.js"></script>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/home.js"></script>
 </body>
-
 </html>

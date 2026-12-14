@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>State and Trajectory Estimation of a Tensegrity Robot | Shrimed Sangani</title>
+  <meta name="description" content="Building a tensegrity robot and the data behind a factor-graph state estimator. IEEE RoboSoft 2026.">
+  <meta name="theme-color" content="#f4ede1">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="State and Trajectory Estimation of a Tensegrity Robot | Shrimed Sangani">
+  <meta property="og:description" content="Building a tensegrity robot and the data behind a factor-graph state estimator. IEEE RoboSoft 2026.">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/project.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-wrap">
+      <div class="nav-bar">
+        <a href="../index.html" class="brand" aria-label="Shrimed Sangani, home"><span class="brand-dot">SS</span>Shrimed Sangani</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+        <nav class="nav-links" id="nav-links" aria-label="Primary">
+          <a href="../index.html#work">Projects</a>
+          <a href="../index.html#roadmap">My Journey</a>
+          <a href="../index.html#about">About</a>
+          <a href="../assets/Shrimed_Sangani_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="../index.html#contact" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="pj">
+    <div class="wrap">
+      <section class="p-head">
+        <a class="back fade f1" href="../index.html#work">← All projects</a>
+        <h1 class="p-title split">State and Trajectory Estimation of a Tensegrity Robot</h1>
+        <div class="p-meta fade f3"><div><small>Role</small><span>Aresty Program Undergraduate Research Assistant</span></div><div><small>Professor</small><span>Prof. Kostas Bekris (PRACSYS Lab)</span></div><div><small>When</small><span>2024 – 2026</span></div><div><small>Publication</small><span>IEEE RoboSoft 2026 paper</span></div></div>
+        <nav class="p-tabs fade f4" aria-label="On this page">
+          <a href="#overview"><span>01</span>Overview</a>
+          <a href="#how"><span>02</span>How I contributed</a>
+          <a href="#result"><span>03</span>Result</a>
+        </nav>
+      </section>
+
+      <section class="p-sec" id="overview">
+        <div class="p-sec-head rv"><span class="p-sec-num">01</span><h2>Project overview</h2></div>
+        <p class="overview-text rv">Through the Rutgers Aresty Research Program, I worked under Prof. Kostas Bekris at the PRACSYS Lab on <span class="hl">estimating the position, orientation, and motion of a three-bar tensegrity robot</span>. These robots combine rigid bars with flexible cables, allowing them to deform around obstacles but making their movement difficult to track accurately.</p>
+      </section>
+
+      <section class="p-sec" id="how">
+        <div class="p-sec-head rv"><span class="p-sec-num">02</span><h2>How I contributed</h2></div>
+        <div class="story" id="story">
+          <div class="story-line"><i id="story-progress"></i></div>
+          <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-body split">
+              <div class="step-text">
+              <h3>Built and programmed the robot</h3>
+              <p>I <b>built a new tensegrity robot</b>, repaired an existing platform, developed <b>Arduino and Python</b> code to execute different gaits and trajectories, and edited existing Python and Arduino tools. This provided working hardware and software for collecting data and testing the estimation framework.</p>
+              </div>
+              <div class="step-media one"><figure><div class="frame "><img src="../assets/img/tensegrity-robot.jpg" alt="The three-bar tensegrity robot" loading="lazy"></div><figcaption class="cap">Figure 1: Three-Bar Tensegrity Robot</figcaption></figure></div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3>Collected and labeled experimental data</h3>
+              <p>I ran experiments on <b>flat ground, ramps, pebbles, and obstacle courses</b> to capture the robot’s movement under different conditions. I also <b>manually labeled ground-truth data</b> to provide a reference for measuring estimation accuracy.</p>
+              <div class="fig-row"><figure style="flex:1;max-width:820px"><div class="frame dark"><video data-autoplay muted loop playsinline controls preload="none" poster="../assets/img/tensegrity-estimation-poster.jpg"><source src="../assets/video/tensegrity-estimation.mp4" type="video/mp4"></video></div><figcaption class="cap">Figure 2: Running the Robot on Flat Ground (Example)</figcaption></figure></div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3>Contributed to the state-estimation framework</h3>
+              <p>Our team developed a <b>factor-graph framework</b> that combined noisy depth-camera and cable-length measurements to estimate the position and orientation of the robot’s three bars. My contributions included <b>experimental testing and ground-truth preparation</b> to evaluate the estimates against the robot’s actual motion.</p>
+              <div class="fig-row"><figure style="flex:1"><div class="frame plain"><img src="../assets/img/tensegrity-framework.png" alt="Estimation framework" loading="lazy"></div><figcaption class="cap">Figure 3: Estimation Framework. Source: Granados et al., IEEE RoboSoft 2026 (CC BY 4.0)</figcaption></figure></div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <h3>Evaluated continuous motion tracking</h3>
+              <p>The framework used <b>Chebyshev polynomials</b> to represent the robot’s motion as continuous trajectories, even when there were missing sensor measurements. These trajectories supported the broader goal of <b>system identification</b> and learning how the robot moves.</p>
+              <div class="fig-row"><figure style="flex:1;max-width:900px"><div class="frame plain"><img src="../assets/img/tensegrity-trajectory.png" alt="Estimated poses and Chebyshev trajectory" loading="lazy"></div><figcaption class="cap">Figure 4: (i) Estimated vs. Ground-Truth Poses, (ii) Chebyshev Trajectory with Estimated Endcaps. Source: Granados et al., IEEE RoboSoft 2026 (CC BY 4.0)</figcaption></figure></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="p-sec" id="result">
+        <div class="p-sec-head rv"><span class="p-sec-num">03</span><h2>Result</h2></div>
+        <div class="note rv">On the collected dataset, the estimator <b>reduced rotation error by approximately 30%</b> compared with a prior ICP-based method and <b>required no manual initialization</b>. The work led to a <b>co-authored publication at IEEE RoboSoft 2026</b>, and I presented the research at the <b>Rutgers Annual Research Symposium</b> in April 2026.</div>
+        <div class="acc-split rv">
+          <div><div class="table-card" style="margin-top:0"><table class="table"><thead><tr><th>Method (collected dataset)</th><th>Center of mass error</th><th>Translation error</th><th>Rotation error</th></tr></thead><tbody>
+            <tr><td>Prior ICP-based method</td><td>0.0224</td><td>0.0289</td><td>0.523</td></tr>
+            <tr><td>Factor graph (ours)</td><td>0.0256</td><td>0.0248</td><td class="ok">0.366 (≈30% lower)</td></tr></tbody></table></div>
+            <p class="cap" style="margin:8px 0 0">Figure 5: Accuracy Comparison. Values from Table II of the paper; position errors in meters.</p></div>
+        </div>
+        <div class="pub rv"><div><small>IEEE RoboSoft 2026</small><h4>State and Trajectory Estimation of Tensegrity Robots via Factor Graphs and Chebyshev Polynomials</h4><p>E. Granados, P. Meng, C. Tang, <b>S. Sangani</b>, W. Johnson, R. Kramer-Bottiglio, K. Bekris</p></div><a class="btn btn-light" href="https://openreview.net/forum?id=Cfja1FKvXJ" target="_blank" rel="noopener">Read the paper</a></div>
+      </section>
+
+      <div class="next">
+        <div><small>Next project</small><a class="big" href="vibration-control.html">Drone Vibration Control →</a></div>
+        <a class="btn btn-light" href="../index.html#work">All projects</a>
+      </div>
+    </div>
+  </main>
+  <footer class="p-foot"><div class="wrap"><span>© 2026 Shrimed Sangani</span><a href="mailto:shrimed.sangani@gmail.com">shrimed.sangani@gmail.com</a><a href="../index.html">Home</a></div></footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Robotic Canoe | Shrimed Sangani</title>
+  <meta name="description" content="A crank-driven rowing mechanism, designed in SolidWorks and 3D printed, that became the highlight of an exhibition with 2,000+ visitors.">
+  <meta name="theme-color" content="#f4ede1">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Robotic Canoe | Shrimed Sangani">
+  <meta property="og:description" content="A crank-driven rowing mechanism, designed in SolidWorks and 3D printed, that became the highlight of an exhibition with 2,000+ visitors.">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/project.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-wrap">
+      <div class="nav-bar">
+        <a href="../index.html" class="brand" aria-label="Shrimed Sangani, home"><span class="brand-dot">SS</span>Shrimed Sangani</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+        <nav class="nav-links" id="nav-links" aria-label="Primary">
+          <a href="../index.html#work">Projects</a>
+          <a href="../index.html#roadmap">My Journey</a>
+          <a href="../index.html#about">About</a>
+          <a href="../assets/Shrimed_Sangani_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="../index.html#contact" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="pj">
+    <div class="wrap">
+      <section class="p-head">
+        <a class="back fade f1" href="../index.html#work">← All projects</a>
+        <h1 class="p-title split">Robotic Canoe</h1>
+        <div class="p-meta three fade f3"><div><small>Organization</small><span>Atmiya Care Charities (Nonprofit)</span></div><div><small>When</small><span>Fall 2024</span></div><div><small>Tools</small><span>SolidWorks · 3D printing · Simulation</span></div></div>
+        <nav class="p-tabs fade f4" aria-label="On this page">
+          <a href="#overview"><span>01</span>Overview</a>
+          <a href="#how"><span>02</span>How I built it</a>
+          <a href="#result"><span>03</span>Result</a>
+        </nav>
+      </section>
+
+      <section class="p-sec" id="overview">
+        <div class="p-sec-head rv"><span class="p-sec-num">01</span><h2>Project overview</h2></div>
+        <p class="overview-text rv"><span class="hl">I led the robotics team in building a moving canoe display</span> for a nonprofit organization’s Olympics-themed exhibition. The mechanism made toy figures perform a continuous rowing motion, bringing the canoe scene to life.</p>
+      </section>
+
+      <section class="p-sec" id="how">
+        <div class="p-sec-head rv"><span class="p-sec-num">02</span><h2>How I built it</h2></div>
+        <div class="story" id="story">
+          <div class="story-line"><i id="story-progress"></i></div>
+          <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-body split">
+              <div class="step-text">
+              <h3>Designed and simulated the mechanism</h3>
+              <p>I initially used <b>bendable iron rods</b> (shown in Fig. 2), expecting them to produce the rowing motion easily. However, the rods were not straight or properly aligned, so the mechanism barely moved. I then modeled the components in <b>SolidWorks</b>, checked their movement through <b>motion simulations</b>, and <b>3D-printed</b> the parts using a Creality printer.</p>
+              </div>
+              <div class="step-media one"><figure><div class="frame "><video data-autoplay muted loop playsinline controls preload="none" poster="../assets/img/canoe-mechanism-cad-poster.jpg"><source src="../assets/video/canoe-mechanism-cad.mp4" type="video/mp4"></video></div><figcaption class="cap">Figure 1: SolidWorks Motion Simulation</figcaption></figure></div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3>Refined the mechanism through testing</h3>
+              <p>The first printed design used <b>four arms</b>, but I attached the motor-driven arm away from the midpoint of the central rod. This left more weight on one side, causing the rod to tilt and get stuck in the wooden support bracket. <b>Moving the driving arm to the center</b> balanced the mechanism and allowed it to complete a smooth circular motion.</p>
+              <p>Further testing showed that two supporting arms were unnecessary. I removed them, leaving the final <b>three-arm arrangement</b>: one motor-driven arm and two arms supporting the central rod.</p>
+              <div class="fig-row"><figure style="flex:1;max-width:980px"><div class="frame"><img src="../assets/img/canoe-build-steps-hd.png" alt="Design iterations" loading="lazy"></div><figcaption class="cap">Figure 2: Design Iterations</figcaption></figure></div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3>Adjusted the speed and tested the mechanism</h3>
+              <p>I added a <b>speed controller</b> to adjust the rowing speed. Repeated testing helped me refine the movement and check that the mechanism could <b>run consistently for extended periods</b>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="p-sec" id="result">
+        <div class="p-sec-head rv"><span class="p-sec-num">03</span><h2>Result</h2></div>
+        <div class="kpis two res-kpis rv"><div class="kpi"><b>2,000<em>+</em></b><span>visitors at the exhibition</span></div><div class="kpi"><b>4 <em>h</em></b><span>of reliable operation</span></div></div>
+        <div class="note rv">The finished canoe display produced a <b>continuous rowing motion</b>, <b>ran for 4 hours</b>, and became a highlight of the exhibition, which welcomed <b>more than 2,000 visitors</b>.</div>
+        <div class="result-hero one-fig portrait-vid rv"><figure><div class="frame dark"><video data-autoplay muted loop playsinline controls preload="none" poster="../assets/img/canoe-results-poster.jpg"><source src="../assets/video/canoe-results.mp4" type="video/mp4"></video></div><figcaption class="cap">Figure 3: Final Canoe Demonstration</figcaption></figure></div>
+      </section>
+
+      <div class="next">
+        <div><small>Next project</small><a class="big" href="trea-fixture.html">Internship: TREA Assembly Fixture →</a></div>
+        <a class="btn btn-light" href="../index.html#work">All projects</a>
+      </div>
+    </div>
+  </main>
+  <footer class="p-foot"><div class="wrap"><span>© 2026 Shrimed Sangani</span><a href="mailto:shrimed.sangani@gmail.com">shrimed.sangani@gmail.com</a><a href="../index.html">Home</a></div></footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

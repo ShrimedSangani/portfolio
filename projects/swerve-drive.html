@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Differential Swerve Drive Robot | Shrimed Sangani</title>
+  <meta name="description" content="An omnidirectional VEX U robot with four differential swerve modules. I designed the custom gears and wrote the PID control.">
+  <meta name="theme-color" content="#f4ede1">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Differential Swerve Drive Robot | Shrimed Sangani">
+  <meta property="og:description" content="An omnidirectional VEX U robot with four differential swerve modules. I designed the custom gears and wrote the PID control.">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/project.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-wrap">
+      <div class="nav-bar">
+        <a href="../index.html" class="brand" aria-label="Shrimed Sangani, home"><span class="brand-dot">SS</span>Shrimed Sangani</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+        <nav class="nav-links" id="nav-links" aria-label="Primary">
+          <a href="../index.html#work">Projects</a>
+          <a href="../index.html#roadmap">My Journey</a>
+          <a href="../index.html#about">About</a>
+          <a href="../assets/Shrimed_Sangani_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="../index.html#contact" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="pj">
+    <div class="wrap">
+      <section class="p-head">
+        <a class="back fade f1" href="../index.html#work">← All projects</a>
+        <h1 class="p-title split">Differential Swerve Drive Robot</h1>
+        <div class="p-meta fade f3"><div><small>My role</small><span>Software lead · Gear designer</span></div><div><small>Team</small><span>8 engineers (under Prof. Zou)</span></div><div><small>When</small><span>2025 – 2026</span></div><div><small>Tools</small><span>VEX V5 · C++ (PROS) · SolidWorks</span></div></div>
+        <nav class="p-tabs fade f4" aria-label="On this page">
+          <a href="#overview"><span>01</span>Overview</a>
+          <a href="#how"><span>02</span>How I built it</a>
+          <a href="#result"><span>03</span>Result</a>
+        </nav>
+      </section>
+
+      <section class="p-sec" id="overview">
+        <div class="p-sec-head rv"><span class="p-sec-num">01</span><h2>Project overview</h2></div>
+        <p class="overview-text rv">For my senior design project at Rutgers, my team developed a differential swerve drivetrain for the 2025–2026 VEX U Robotics Competition. Each wheel module used two motors to control wheel speed and steering, allowing the robot to move forward, sideways, or diagonally without turning its body. <span class="hl">I led the software development, designed the gears, and helped 3D-print and assemble the modules.</span></p>
+      </section>
+
+      <section class="p-sec" id="how">
+        <div class="p-sec-head rv"><span class="p-sec-num">02</span><h2>How I built it</h2></div>
+        <div class="story" id="story">
+          <div class="story-line"><i id="story-progress"></i></div>
+          <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3>Selected the drivetrain</h3>
+              <p>We compared <b>holonomic, coaxial swerve, and differential swerve</b> designs before choosing differential swerve. In this arrangement, the combined motion of two motors controls both driving and steering through a shared gear system. Coordinating the four modules allows the robot to translate, rotate, or do both simultaneously.</p>
+              <div class="fig-row"><figure style="flex:1"><div class="frame"><img src="../assets/img/swerve-compare-hdrive.jpg" alt="H-drive example" loading="lazy"></div><figcaption class="cap">Figure 1: H-Drive Example</figcaption></figure><figure style="flex:1"><div class="frame"><img src="../assets/img/swerve-compare-coaxial.jpg" alt="Coaxial swerve example" loading="lazy"></div><figcaption class="cap">Figure 2: Coaxial Swerve Example</figcaption></figure><figure style="flex:1.201"><div class="frame"><img src="../assets/img/swerve-compare-differential.jpg" alt="Differential swerve variation" loading="lazy"></div><figcaption class="cap">Figure 3: Differential Swerve Drive Example</figcaption></figure></div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-body split">
+              <div class="step-text">
+              <h3>Designed the gears and modules</h3>
+              <p>I designed the gears in <b>SolidWorks</b> and worked with teammates to integrate them into the wheel modules. Each module needed to fit within a <b>3 × 3 × 3-inch</b> space, with four modules arranged inside a <b>15 × 15 × 15-inch</b> robot. Each module combined three subsystems: <b>inner and outer spur gears</b> for differential steering, <b>bevel gear pairs</b> for driving, and a wheel with rollers to reduce friction with the ground. Motor torque-speed curves and gear-ratio calculations helped us balance driving speed, steering response, and available torque.</p>
+              </div>
+              <div class="step-media one"><figure><div class="frame "><img src="../assets/img/swerve-chassis-layout.jpg" alt="Chassis blueprint with module locations" loading="lazy"></div><figcaption class="cap">Figure 4: Chassis Layout and Module Locations</figcaption></figure></div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-body split">
+              <div class="step-text">
+              <h3>Printed and assembled the prototypes</h3>
+              <p>We manufactured the printed parts using <b>PETG and PETG-CF</b> and assembled them with the motors, shafts, and supporting hardware. Repeated testing revealed issues with <b>gear meshing, clearances, and alignment</b>. I helped print and assemble revised parts as we refined the design. We chose <b>PETG-CF over aluminum</b> to keep the modules light while still providing enough structural stability, and after minor refinements the printed gears ran smoothly.</p>
+              </div>
+              <div class="step-media one"><figure><div class="frame "><img src="../assets/img/swerve-module-closeup.jpg" alt="Assembled swerve module" loading="lazy"></div><figcaption class="cap">Figure 5: Assembled Module with Printed Gears</figcaption></figure></div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <h3>Developed the control software</h3>
+              <p>I programmed the <b>VEX V5 Brain in C++ using PROS</b> to translate handheld controller inputs into wheel-speed and steering commands. <b>Encoder feedback and PID control</b> helped each module reach and maintain its requested steering angle, while <b>IMU feedback</b> supported heading control.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">05</div>
+            <div class="step-body split">
+              <div class="step-text">
+              <h3>Tested and refined the complete system</h3>
+              <p>Once the modules and controls were integrated, we tested driving, steering, and changes in direction. These trials helped us identify <b>gear slippage, backlash, and steering jitter</b>. Mechanical adjustments and control tuning improved the robot’s response over several iterations.</p>
+              </div>
+              <div class="step-media one"><figure><div class="frame dark"><video data-autoplay muted loop playsinline controls preload="none" poster="../assets/img/swerve-module-steering-poster.jpg"><source src="../assets/video/swerve-module-steering.mp4" type="video/mp4"></video></div><figcaption class="cap">Figure 6: Video of Modules Operating in Sync</figcaption></figure></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="p-sec" id="result">
+        <div class="p-sec-head rv"><span class="p-sec-num">03</span><h2>Result</h2></div>
+        <div class="kpis two res-kpis rv"><div class="kpi"><b>~40 <em>in/s</em></b><span>omnidirectional driving speed</span></div><div class="kpi"><b>$535</b><span>total cost, under the $700 budget</span></div></div>
+        <div class="note rv">The robot demonstrated <b>omnidirectional movement at approximately 40 inches per second</b>. The four-module design met the required footprint and totaled <b>$534.71</b>, below the $700 budget. The eight 9 W motors drew <b>72 W</b> in total, under the 88 W limit, and delivered a peak torque of <b>3.44 N·m</b>, enough for the scoring load. The project brought together gear design, 3D printing, assembly, and feedback control in a working drivetrain.</div>
+        <div class="result-hero even vids rv" style="margin-top:22px"><figure><div class="frame dark"><video data-autoplay muted loop playsinline controls preload="none" poster="../assets/img/swerve-lateral-poster.jpg"><source src="../assets/video/swerve-lateral.mp4" type="video/mp4"></video></div><figcaption class="cap">Figure 7: Driving Sideways</figcaption></figure><figure><div class="frame dark"><video data-autoplay muted loop playsinline controls preload="none" poster="../assets/img/swerve-forward-poster.jpg"><source src="../assets/video/swerve-forward.mp4" type="video/mp4"></video></div><figcaption class="cap">Figure 8: Driving Forward</figcaption></figure></div>
+        <div class="pub rv"><div><small>Rutgers Capstone Senior Design Expo 2026</small><h4>Novel Differential Servo Drive for Autonomous Robot Tracking and Maneuver</h4><p><b>S. Sangani</b>, A. Chaudhari, A. Padhy, M. Rawal, Prof. Zou</p></div><a class="btn btn-light" href="../assets/docs/swerve-capstone-poster.pdf" target="_blank" rel="noopener">View the poster</a></div>
+      </section>
+
+      <div class="next">
+        <div><small>Next project</small><a class="big" href="tensegrity.html">PRACSYS Lab Research: Tensegrity Robot →</a></div>
+        <a class="btn btn-light" href="../index.html#work">All projects</a>
+      </div>
+    </div>
+  </main>
+  <footer class="p-foot"><div class="wrap"><span>© 2026 Shrimed Sangani</span><a href="mailto:shrimed.sangani@gmail.com">shrimed.sangani@gmail.com</a><a href="../index.html">Home</a></div></footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

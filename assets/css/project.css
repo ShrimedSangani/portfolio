@@ -1,0 +1,188 @@
+/* Shared project-page design (loaded after style.css on every project page).
+   Times only for the three section titles; everything else Inter. */
+main.pj { --f-head: "Inter", system-ui, sans-serif; --f-mono: "Inter", system-ui, sans-serif; }
+
+/* Layout: equal side gaps */
+main.pj .wrap { max-width: none; padding: 0 10vw; }
+main.pj .p-head::before { left: -10vw; right: -10vw; }
+
+/* Title */
+main.pj .p-title { max-width: none; letter-spacing: -0.03em; background: linear-gradient(100deg, #fff4dc 0%, #f2b33d 22%, #ff7a2f 42%, #e0452b 58%, #f2b33d 78%, #fff4dc 100%); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; animation: titleShine 7s ease-in-out infinite alternate; filter: drop-shadow(0 6px 26px rgba(242,140,50,.28)); }
+@keyframes titleShine { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
+@media (prefers-reduced-motion: reduce) { main.pj .p-title { animation: none; } }
+
+/* Results stats in the header */
+main.pj .head-kpis { margin-top: 14px; }
+main.pj .head-kpis .kpi { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.14); padding: 16px 18px 14px; }
+main.pj .head-kpis .kpi b { color: #f2b33d; font-size: clamp(28px, 2.6vw, 38px); }
+main.pj .head-kpis .kpi b em { color: #ff8a4c; }
+main.pj .head-kpis .kpi span { color: rgba(255,255,255,.72); margin-top: 8px; }
+
+/* Sections */
+main.pj .p-sec { padding-top: clamp(48px, 6vw, 80px); }
+main.pj .p-sec-head h2 { font-family: "Times New Roman", Times, "Liberation Serif", serif; }
+main.pj .p-sec-num { font-size: 26px; letter-spacing: 0.06em; }
+main.pj .overview-text { font-weight: 400; max-width: none; font-size: clamp(20px, 1.9vw, 27px); line-height: 1.4; }
+
+/* Steps as cards */
+main.pj .step { padding-bottom: 18px; }
+main.pj .step-num { margin-top: 18px; }
+main.pj .step-body { background: rgba(255,255,255,.6); border: 1px solid var(--line); border-radius: 20px; padding: 22px 26px; box-shadow: 0 10px 30px -24px rgba(21,23,28,.35); }
+main.pj .step h3 { margin-top: 0; font-size: clamp(24px, 1.9vw, 29px); }
+main.pj .step p { max-width: none; font-size: 19.5px; line-height: 1.6; margin-top: 8px; color: var(--ink); }
+main.pj .step .verdict { font-size: 15px; }
+main.pj .step-media { max-width: 1200px; }
+main.pj .step-media.one { max-width: 1000px; }
+
+/* Text left, media right */
+main.pj .step-body.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: clamp(24px, 3vw, 44px); align-items: center; }
+main.pj .step-body.split.sqm { grid-template-columns: minmax(0, 1fr) minmax(0, 340px); }
+main.pj .step-body.split.wide { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+main.pj .step-body.split .step-media { margin-top: 0; max-width: none; }
+main.pj .step-body.split.wide .step-media { grid-template-columns: 1fr 1fr; align-items: start; }
+main.pj .step-body.split.wide .frame { aspect-ratio: 4 / 3; overflow: hidden; }
+main.pj .step-body.split.wide .frame video, main.pj .step-body.split.wide .frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+main.pj .step-body.split:not(.wide) .frame img { max-height: 320px; width: 100%; object-fit: contain; display: block; }
+
+/* Square videos */
+main.pj .frame.sq { max-width: 340px; width: 100%; margin: 0 0 0 auto; aspect-ratio: 1 / 1; }
+main.pj .frame.sq video { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+@media (max-width: 960px) {
+  main.pj .wrap { padding: 0 6vw; }
+  main.pj .p-head::before { left: -6vw; right: -6vw; }
+  main.pj .step-body.split, main.pj .step-body.split.sqm, main.pj .step-body.split.wide { grid-template-columns: 1fr; }
+  main.pj .step p { font-size: 18px; }
+  main.pj .frame.sq { margin: 0 auto; }
+}
+
+/* Two related steps side by side in one card */
+main.pj .step-body.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; }
+main.pj .duo-half { padding: 22px 26px; display: flex; flex-direction: column; }
+main.pj .duo-half + .duo-half { border-left: 1px solid var(--line); }
+main.pj .duo-half .step-media { margin-top: auto; padding-top: 16px; }
+main.pj .duo-half .frame.sq { margin: 0 auto; }
+main.pj .duo-half .verdict { align-self: flex-start; }
+@media (max-width: 960px) { main.pj .step-body.duo { grid-template-columns: 1fr; } main.pj .duo-half + .duo-half { border-left: 0; border-top: 1px solid var(--line); } }
+
+main.pj .p-meta.three { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 640px) { main.pj .p-meta.three { grid-template-columns: 1fr; } }
+
+/* Step with three figures: two on top, one full-width below */
+main.pj .step-body.split.wide .step-media.quad { grid-template-columns: 1fr 1fr; }
+main.pj .step-body.split.wide .step-media.quad figure:nth-child(3) { grid-column: 1 / -1; }
+main.pj .step-body.split.wide .step-media.quad .wide-fig { aspect-ratio: auto; }
+main.pj .step-body.split.wide .step-media.quad .wide-fig img { height: auto; object-fit: contain; }
+main.pj .step-body.split.wide .step-media.quad .frame img { object-fit: contain; }
+
+/* Right column with figures stacked vertically */
+main.pj .step-body.split.stackm { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); }
+main.pj .step-media.stack { grid-template-columns: 1fr; gap: 12px; }
+main.pj .step-media.stack img { width: 100%; height: auto; display: block; max-height: none; }
+/* Single figure in a result section */
+main.pj .result-hero.one-fig { display: block; max-width: 640px; margin: 18px auto 0; }
+
+/* Text starts at the top of the card, level with the step number */
+main.pj .step-body.split { align-items: start; }
+
+/* Result text matches the Project overview description */
+main.pj .note { background: none; border: 0; border-radius: 0; box-shadow: none; padding: 0; margin-top: 22px; font-size: clamp(20px, 1.9vw, 27px); line-height: 1.4; font-weight: 400; color: var(--ink); max-width: none; }
+main.pj .note b { font-weight: 700; }
+
+/* Full, uncropped images inside two-half cards */
+main.pj .duo-half .step-media.stack { display: grid; grid-template-columns: 1fr; gap: 10px; max-width: none; }
+main.pj .duo-half .step-media.stack img { width: 100%; height: auto; object-fit: contain; max-height: none; display: block; }
+main.pj .duo-half .frame.pad img { padding: 6px; }
+main.pj .duo-half .step-media.stack { margin-top: 16px; padding-top: 0; }
+main.pj .result-hero.even { align-items: end; }
+main.pj .result-hero.even { align-items: start; }
+main.pj .result-hero.even .frame.pad { aspect-ratio: 5 / 4; display: flex; align-items: center; justify-content: center; }
+main.pj .result-hero.even .frame.pad img { width: 100%; height: 100%; object-fit: contain; }
+
+/* Step with text + small figure on the left, large figure on the right */
+main.pj .step-body.split.bigfig { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+main.pj .step-body.split.bigfig > .step-media { align-self: center; }
+main.pj .step-media.stack.under { margin-top: 16px; max-width: none; }
+main.pj .step-media.stack img { width: 100%; height: auto; max-height: none; object-fit: contain; display: block; }
+/* Smaller result images */
+main.pj .result-hero.even { max-width: none; gap: 12px; margin-left: auto; margin-right: auto; }
+@media (max-width: 960px) { main.pj .step-body.split.bigfig { grid-template-columns: 1fr; } }
+
+/* Result plots: no card around them */
+main.pj .result-hero .frame.pad { background: none; border: 0; box-shadow: none; border-radius: 0; }
+main.pj .result-hero .frame.pad img { padding: 0; }
+
+/* Figures on one line, equal heights (flex set to each image's aspect ratio) */
+main.pj .fig-row { display: flex; gap: 14px; margin-top: 16px; align-items: flex-start; }
+main.pj .fig-row figure { min-width: 0; margin: 0; }
+main.pj .fig-row img { width: 100%; height: auto; display: block; }
+@media (max-width: 760px) { main.pj .fig-row { flex-direction: column; } }
+
+/* Overview emphasis: orange text instead of a highlighter background */
+main.pj .overview-text .hl { background: none; color: var(--accent-ink); font-weight: 700; }
+/* Result plots cropped to the same shape: show at natural aspect, captions aligned */
+main.pj .result-hero.even .frame.pad { aspect-ratio: 6 / 5; display: block; }
+main.pj .result-hero.even .frame.pad img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Overview with an image beside the text */
+main.pj .overview-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); gap: clamp(24px, 3vw, 48px); align-items: start; margin-top: 22px; }
+main.pj .overview-split .overview-text { margin-top: 0; }
+main.pj .overview-split figure { margin: 0; }
+main.pj .overview-split img { width: 100%; height: auto; display: block; }
+@media (max-width: 960px) { main.pj .overview-split { grid-template-columns: 1fr; } }
+
+/* Single step images: frame hugs the image (no empty side bars) */
+main.pj .step-body.split:not(.wide):not(.bigfig) .step-media.one figure { width: fit-content; max-width: 100%; margin-left: auto; }
+main.pj .step-body.split:not(.wide):not(.bigfig) .step-media.one .frame img { width: auto; max-width: 100%; max-height: 320px; }
+
+/* Overview with an image beneath the text */
+main.pj .overview-stack { margin-top: 22px; }
+main.pj .overview-stack .overview-text { margin-top: 0; }
+main.pj .overview-stack figure { margin: 18px auto 0; width: min(360px, 100%); }
+main.pj .overview-stack img { width: 100%; height: auto; display: block; }
+
+/* Result videos: square, side by side, no forced plot shape */
+main.pj .result-hero.even.vids { max-width: 900px; }
+main.pj .result-hero.even.vids .frame { aspect-ratio: 1 / 1; overflow: hidden; }
+main.pj .result-hero.even.vids video { width: 100%; height: 100%; object-fit: cover; display: block; }
+main.pj .kpis.two { grid-template-columns: repeat(2, 1fr); }
+main.pj .result-hero.one-fig.portrait-vid { max-width: min(320px, calc((100vh - 220px) * 9 / 16)); }
+main.pj .fig-row figure .frame img { width: 100%; height: auto; }
+
+/* Accuracy table beside a video */
+main.pj .acc-split { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 40px); align-items: center; margin-top: 22px; }
+main.pj .acc-split figure { margin: 0; }
+main.pj .acc-split video { width: 100%; display: block; }
+@media (max-width: 960px) { main.pj .acc-split { grid-template-columns: 1fr; } }
+main.pj .acc-split { grid-template-columns: 1fr; }
+main.pj .acc-split figure { max-width: 820px; width: 100%; margin: 0 auto; }
+
+/* Result stats under the Result heading */
+main.pj .res-kpis { margin-top: 20px; margin-bottom: 4px; }
+main.pj .res-kpis .kpi { background: rgba(255,255,255,.6); box-shadow: 0 10px 30px -24px rgba(21,23,28,.35); }
+main.pj .res-kpis .kpi b em { color: var(--accent-ink); }
+main.pj .kpis.two { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 640px) { main.pj .res-kpis { grid-template-columns: 1fr; } }
+
+/* Figures shown without a card frame */
+main.pj .frame.plain { background: none; border: 0; box-shadow: none; border-radius: 0; }
+main.pj .frame.plain img { padding: 0; }
+main.pj .acc-split > * { min-width: 0; }
+
+/* Phones: give step cards more room */
+@media (max-width: 640px) {
+  main.pj .wrap { padding: 0 5vw; }
+  main.pj .p-head::before { left: -5vw; right: -5vw; }
+  main.pj .step { grid-template-columns: 30px 1fr; gap: 0 10px; }
+  main.pj .step-num { width: 30px; height: 30px; font-size: 11px; margin-top: 14px; }
+  main.pj .story-line { left: 14px; }
+  main.pj .step-body, main.pj .duo-half { padding: 16px 16px; }
+  main.pj .step-body.duo { padding: 0; }
+  main.pj .step h3 { font-size: 21px; }
+  main.pj .step p { font-size: 16.5px; }
+  main.pj .step-body.split.wide .step-media, main.pj .step-body.split.wide .step-media.quad { grid-template-columns: 1fr; }
+  main.pj .overview-text, main.pj .note { font-size: 18.5px; }
+}
+/* Tap an image to open it full size */
+main.pj .frame img { cursor: zoom-in; }

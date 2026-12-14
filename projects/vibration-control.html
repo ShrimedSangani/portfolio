@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Drone Camera Vibration Control | Shrimed Sangani</title>
+  <meta name="description" content="Modal and harmonic FEA found a 72 Hz resonance in a drone camera mount; digital filtering reduced RMS vibration by about 22%.">
+  <meta name="theme-color" content="#f4ede1">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Drone Camera Vibration Control | Shrimed Sangani">
+  <meta property="og:description" content="Modal and harmonic FEA found a 72 Hz resonance in a drone camera mount; digital filtering reduced RMS vibration by about 22%.">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/project.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-wrap">
+      <div class="nav-bar">
+        <a href="../index.html" class="brand" aria-label="Shrimed Sangani, home"><span class="brand-dot">SS</span>Shrimed Sangani</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+        <nav class="nav-links" id="nav-links" aria-label="Primary">
+          <a href="../index.html#work">Projects</a>
+          <a href="../index.html#roadmap">My Journey</a>
+          <a href="../index.html#about">About</a>
+          <a href="../assets/Shrimed_Sangani_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="../index.html#contact" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="pj">
+    <div class="wrap">
+      <section class="p-head">
+        <a class="back fade f1" href="../index.html#work">← All projects</a>
+        <h1 class="p-title split">Drone Camera Vibration Control</h1>
+        <div class="p-meta three fade f3"><div><small>Class</small><span>Multiphysics Simulations</span></div><div><small>When</small><span>Spring 2025</span></div><div><small>Tools</small><span>SolidWorks · ANSYS · MATLAB</span></div></div>
+        <nav class="p-tabs fade f4" aria-label="On this page">
+          <a href="#overview"><span>01</span>Overview</a>
+          <a href="#how"><span>02</span>How I built it</a>
+          <a href="#result"><span>03</span>Result</a>
+        </nav>
+      </section>
+
+      <section class="p-sec" id="overview">
+        <div class="p-sec-head rv"><span class="p-sec-num">01</span><h2>Project overview</h2></div>
+        <p class="overview-text rv">In this project, I explored <span class="hl">how rotor vibrations, frame stiffness, and camera weight affect a drone-mounted camera</span>. I used finite element analysis to find unwanted resonance frequencies and then made digital filters to reduce them.</p>
+      </section>
+
+      <section class="p-sec" id="how">
+        <div class="p-sec-head rv"><span class="p-sec-num">02</span><h2>How I built it</h2></div>
+        <div class="story" id="story">
+          <div class="story-line"><i id="story-progress"></i></div>
+          <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-body split">
+              <div class="step-text">
+              <h3>Modeled the drone and camera</h3>
+              <p>I created a complete quadcopter assembly with a mounted camera in <b>SolidWorks</b>. The model used an aluminum frame with a Young’s modulus of <b>69 GPa</b> and a <b>2 kg</b> camera payload.</p>
+              </div>
+              <div class="step-media one"><figure><div class="frame pad"><img src="../assets/img/drone-cad.png" alt="Drone CAD model" loading="lazy"></div><figcaption class="cap">Figure 1: Drone (CAD Model)</figcaption></figure></div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3>Analyzed the vibration response</h3>
+              <p><b>Modal and harmonic response simulations</b> in <b>ANSYS Mechanical</b> identified the natural frequencies, deformation patterns, and camera displacement. I then varied the <b>frame stiffness</b> and <b>payload mass</b> to understand how they shifted the natural frequencies and affected resonance.</p>
+              <div class="fig-row"><figure style="flex:3.3"><div class="frame dark"><img src="../assets/img/drone-modal-deformation-tight.png" alt="Modal deformation" loading="lazy"></div><figcaption class="cap">Figure 2: Modal Deformation</figcaption></figure><figure style="flex:4.32"><div class="frame "><img src="../assets/img/drone-modal-frequencies.png" alt="Resonance frequencies" loading="lazy"></div><figcaption class="cap">Figure 3: Resonance Frequencies</figcaption></figure></div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3>Applied digital filters to reduce spikes at resonance frequencies</h3>
+              <p>I exported the simulation results to <b>MATLAB</b> and modeled the response using a <b>second-order transfer function</b>. A <b>fourth-order Butterworth low-pass filter</b> with a 300 Hz cutoff reduced higher-frequency content, while a <b>notch filter</b> targeted the resonance peak.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="p-sec" id="result">
+        <div class="p-sec-head rv"><span class="p-sec-num">03</span><h2>Result</h2></div>
+        <div class="note rv">The simulation identified a first natural frequency of <b>70.317 Hz</b> and a peak vertical camera displacement of approximately <b>94 µm at 72 Hz</b>. The low-pass filter reduced the RMS of the processed vibration response by approximately <b>22%</b>, while the notch filter targeted the resonance peak. These were simulation and signal-processing results; physical camera stabilization was not demonstrated.</div>
+        <div class="result-hero even rv"><figure><div class="frame pad"><img src="../assets/img/drone-fig4-crop.png" alt="Displacement vs frequency" loading="lazy"></div><figcaption class="cap">Figure 4: Directional Deformation vs Frequency</figcaption></figure><figure><div class="frame pad"><img src="../assets/img/drone-fig5-crop.png" alt="Original vs filtered response" loading="lazy"></div><figcaption class="cap">Figure 5: Frequency Response: Original vs Filtered</figcaption></figure></div>
+      </section>
+
+      <div class="next">
+        <div><small>Next project</small><a class="big" href="robotic-canoe.html">Robotic Canoe →</a></div>
+        <a class="btn btn-light" href="../index.html#work">All projects</a>
+      </div>
+    </div>
+  </main>
+  <footer class="p-foot"><div class="wrap"><span>© 2026 Shrimed Sangani</span><a href="mailto:shrimed.sangani@gmail.com">shrimed.sangani@gmail.com</a><a href="../index.html">Home</a></div></footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
