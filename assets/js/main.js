@@ -206,6 +206,22 @@
     };
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(email).then(done, fallback); else fallback();
   });
+
+  // Email links: also copy the address, so it still works when no email app is set up
+  function copyText(t) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t).catch(function () {});
+    var ta = document.createElement("textarea"); ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(ta);
+  }
+  document.querySelectorAll('a[href^="mailto:"]').forEach(function (a) {
+    a.addEventListener("click", function () {
+      var email = a.getAttribute("href").slice(7).split("?")[0];
+      copyText(email);
+      if (!toast) return;
+      toast.textContent = "Email copied: " + email; toast.classList.add("show");
+      clearTimeout(showToast.t); showToast.t = setTimeout(function () { toast.classList.remove("show"); }, 4000);
+    });
+  });
 })();
 
 // Project pages: open an image at full size when tapped or clicked
