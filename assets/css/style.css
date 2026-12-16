@@ -1582,3 +1582,5 @@ html { scroll-padding-top: 0; }
   .g-next-bar::after { background: var(--on-ink); box-shadow: 0 0 0 2px var(--yellow); }
 }
 @media (max-width: 600px) and (prefers-reduced-motion: reduce) { .g-bar::after { transform: none; transition: none; } }
+/* v8.8 Phones only: no Resume/GitHub/LinkedIn widgets in the Contact section */
+@media (max-width: 600px) { .contact6 .wdg-row { display: none !important; } }
