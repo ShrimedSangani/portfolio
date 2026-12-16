@@ -1538,3 +1538,47 @@ html { scroll-padding-top: 0; }
   .ct6-mail { font-size: 18px; }
   .ct6-actions .pill6 { min-height: 40px; padding: 0 16px; font-size: 11.5px; }
 }
+
+/* v8.7 Phones only: hero order (photo before buttons), smaller photo and buttons,
+   and My Journey as a real year timeline */
+@media (max-width: 600px) {
+  /* hero: name, headline, photo, then buttons */
+  .hero6-grid { display: flex !important; flex-direction: column; align-items: stretch; gap: 0; }
+  .hero6-copy { display: contents; }
+  .hero6-copy .label6 { order: 1; }
+  .hero6-copy .name6 { order: 2; }
+  .hero6-copy .headline6 { order: 3; }
+  .hero6-art { order: 4; width: 100%; max-width: 232px !important; margin: 18px auto 0; justify-self: center; }
+  .hero6 .wdg-row { order: 5; display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 22px; }
+  .hero6 .wdg { flex-direction: column; justify-content: center; gap: 6px; padding: 10px 6px; border-radius: 12px; text-align: center; }
+  .hero6 .wdg-ico { width: 30px; height: 30px; border-radius: 9px; }
+  .hero6 .wdg-ico svg { width: 16px; height: 16px; }
+  .hero6 .wdg-txt small, .hero6 .wdg-go { display: none; }
+  .hero6 .wdg-txt b { font-size: 13px; margin: 0; }
+  .otw-big { transform: scale(0.82); transform-origin: left bottom; }
+
+  /* My Journey: year axis + one row per item with a bar spanning its years */
+  .gantt { display: grid !important; grid-template-columns: 1fr !important; grid-template-rows: none !important; row-gap: 18px !important; }
+  .g-grid { display: none !important; }
+  .g-years { display: grid !important; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-column: 1 / -1; grid-row: auto !important; margin: 0 0 2px; border-bottom: 1.5px solid rgba(255,255,255,0.25); padding-bottom: 6px; }
+  .g-years span { font-size: 14px; padding-left: 0; text-align: left; color: rgba(255,255,255,0.75); }
+  .g-bar { grid-column: 1 / -1 !important; grid-row: auto !important; margin: 0; min-height: 0; padding: 0 0 22px; background: none !important; border: 0 !important; box-shadow: none !important; color: var(--on-ink) !important;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; clip-path: none !important; border-radius: 0; }
+  .g-bar:hover { transform: none; }
+  .g-bar .g-ico { width: 30px !important; height: 30px !important; border-radius: 9px; display: grid !important; }
+  .g-ink .g-ico { background: var(--dark) !important; color: var(--rust) !important; }
+  .g-txt b { font-size: 17px !important; }
+  .g-txt span { font-size: 12px !important; opacity: 0.85; }
+  .g-badge { padding: 4px 10px; font-size: 11px; }
+  .g-when { margin-left: auto; padding: 4px 9px; font-size: 10.5px; background: rgba(0,0,0,0.18) !important; color: var(--on-ink); }
+  /* the track: faint full rail + colored span for the years */
+  .g-bar::before, .g-bar::after { content: ""; position: absolute; bottom: 4px; height: 10px; border-radius: 999px; }
+  .g-bar::before { left: 0; right: 0; background: rgba(255,255,255,0.14); }
+  .g-bar::after { left: calc((var(--s) - 1) * 100% / 6); width: calc((var(--e) - var(--s)) * 100% / 6); transform-origin: left; transform: scaleX(0); transition: transform 1s var(--ease) var(--d); }
+  .gantt.in .g-bar::after { transform: scaleX(1); }
+  .g-cream::after { background: var(--paper); }
+  .g-yellow::after { background: var(--yellow); }
+  .g-ink::after { background: var(--dark); }
+  .g-next-bar::after { background: var(--on-ink); box-shadow: 0 0 0 2px var(--yellow); }
+}
+@media (max-width: 600px) and (prefers-reduced-motion: reduce) { .g-bar::after { transform: none; transition: none; } }
