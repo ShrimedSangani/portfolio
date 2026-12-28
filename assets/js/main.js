@@ -256,3 +256,28 @@ document.querySelectorAll('main.pj .frame img').forEach(function (img) {
     });
   });
 })();
+
+// Refresh keeps your place: remember the scroll position and restore it after a reload
+(function () {
+  var key = "scroll:" + location.pathname;
+  var nav = (performance.getEntriesByType && performance.getEntriesByType("navigation")[0]) || {};
+  var isReload = nav.type === "reload" || (performance.navigation && performance.navigation.type === 1);
+  try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}
+  var saved = null;
+  try { saved = sessionStorage.getItem(key); } catch (e) {}
+  if (isReload && saved !== null) {
+    var y = parseInt(saved, 10) || 0;
+    var restore = function () { document.documentElement.style.scrollBehavior = "auto"; window.scrollTo(0, y); document.documentElement.style.scrollBehavior = ""; };
+    restore();
+    requestAnimationFrame(restore);
+    window.addEventListener("load", function () { restore(); setTimeout(restore, 150); setTimeout(restore, 500); });
+  } else if (location.hash) {
+    // normal visit to a link with #section: let the browser jump there
+    try { history.scrollRestoration = "auto"; } catch (e) {}
+  }
+  var t;
+  function save() { try { sessionStorage.setItem(key, String(Math.round(window.scrollY))); } catch (e) {} }
+  window.addEventListener("scroll", function () { clearTimeout(t); t = setTimeout(save, 120); }, { passive: true });
+  window.addEventListener("pagehide", save);
+  window.addEventListener("beforeunload", save);
+})();
