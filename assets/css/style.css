@@ -1641,3 +1641,4 @@ html { scroll-padding-top: 0; }
 /* v9.6 Contact footer: only the back-to-top arrow */
 .contact6 .foot6-bar { justify-content: flex-end; border-top: 0; padding-top: 0; }
 @media (max-width: 960px) { .contact6 .foot6-bar { justify-content: center; } }
+@media (max-width: 600px) { .gantt .g-bar .g-when { margin-left: auto !important; } }
