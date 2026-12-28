@@ -1591,3 +1591,12 @@ html { scroll-padding-top: 0; }
 /* v9.0 About photo: show the supplied crop whole (frame takes the photo's shape) */
 .about-photo:has(img) { height: auto !important; min-height: 0 !important; aspect-ratio: 1316 / 1080; align-self: center; }
 .about-photo img { object-position: 50% 50%; }
+
+/* v9.1 Phones only: name on one line, buttons above a plain photo */
+@media (max-width: 600px) {
+  .hero6 h1.name6 { display: flex; flex-wrap: nowrap; align-items: baseline; gap: 0.25em; white-space: nowrap; font-size: min(8.6vw, 40px) !important; }
+  .name6 .ln, .name6 .ln2 { display: inline-flex; flex-wrap: nowrap; }
+  .hero6 .wdg-row { order: 4; margin-top: 18px; }
+  .hero6-art { order: 5; margin-top: 18px; }
+  .hero6-art .slab, .hero6-art .burst, .hero6-art .burst2, .hero6-art .dots { display: none !important; }
+}
