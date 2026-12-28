@@ -1633,3 +1633,6 @@ html { scroll-padding-top: 0; }
   .bw-pills .bw-date, .bw-summa { padding: 6px 12px; font-size: 12px; }
 }
 @media (max-width: 600px) { .gantt .g-badge { display: none !important; } }
+/* v9.4 Phone-only / laptop-only text in My Journey */
+.m-only { display: none !important; }
+@media (max-width: 600px) { .m-only { display: block !important; } .g-when.m-only { display: inline-block !important; } .d-only { display: none !important; } }
