@@ -1585,6 +1585,6 @@ html { scroll-padding-top: 0; }
 /* v8.8 Phones only: no Resume/GitHub/LinkedIn widgets in the Contact section */
 @media (max-width: 600px) { .contact6 .wdg-row { display: none !important; } }
 /* v8.9 About photo: keep the face and robot arm in frame; no dashed border once a photo is in */
-.about-photo img { object-position: 28% 50%; }
+.about-photo img { object-position: 8% 50%; }
 .about-photo:has(img) { border: 0; }
 @media (max-width: 600px) { .about-photo:has(img) { display: block; min-height: 0; height: auto; aspect-ratio: 4 / 3; } }
