@@ -1636,3 +1636,5 @@ html { scroll-padding-top: 0; }
 /* v9.4 Phone-only / laptop-only text in My Journey */
 .m-only { display: none !important; }
 @media (max-width: 600px) { .m-only { display: block !important; } .g-when.m-only { display: inline-block !important; } .d-only { display: none !important; } }
+/* v9.5 Phones: section content starts at the top so menu links land on the title */
+@media (max-width: 600px) { .about6, .work6, .road6, .contact6 { display: block !important; padding-top: 40px !important; } }

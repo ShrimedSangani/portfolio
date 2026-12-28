@@ -228,3 +228,31 @@
 document.querySelectorAll('main.pj .frame img').forEach(function (img) {
   img.addEventListener('click', function () { window.open(img.currentSrc || img.src, '_blank', 'noopener'); });
 });
+
+// Phones: menu and footer links land just above each section's title (small gap under the top bar)
+(function () {
+  var mq = window.matchMedia("(max-width: 600px)");
+  function titleOf(sec) {
+    if (sec.id === "contact") return sec.querySelector(".otw-inline") || sec.querySelector("h2");
+    return sec.querySelector("h2");
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      if (!mq.matches) return;
+      var id = a.getAttribute("href").slice(1);
+      var sec = id && document.getElementById(id);
+      if (!sec || id === "main") return;
+      e.preventDefault();
+      var y = 0;
+      if (id !== "home") {
+        var t = titleOf(sec) || sec, bar = document.querySelector(".nav6-bar");
+        var barH = bar ? bar.getBoundingClientRect().height : 70;
+        var top = 0, n = t; while (n) { top += n.offsetTop; n = n.offsetParent; }
+        y = top - barH - 18;
+      }
+      var menu = document.documentElement.classList.contains("menu-open");
+      setTimeout(function () { window.scrollTo({ top: Math.max(0, y), behavior: "smooth" }); }, menu ? 60 : 0);
+      if (history.replaceState) history.replaceState(null, "", "#" + id);
+    });
+  });
+})();
