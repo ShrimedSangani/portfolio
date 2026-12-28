@@ -1600,3 +1600,16 @@ html { scroll-padding-top: 0; }
   .hero6-art { order: 5; margin-top: 18px; }
   .hero6-art .slab, .hero6-art .burst, .hero6-art .burst2, .hero6-art .dots { display: none !important; }
 }
+
+/* v9.2 Phones only: home screen fills exactly one screen (hero + skills strip),
+   square photo as wide as the buttons, each later section at least one screen tall */
+@media (max-width: 600px) {
+  .hero6 { box-sizing: border-box; min-height: calc(100svh - 56px) !important; height: auto; padding: 86px 0 18px !important; display: flex !important; flex-direction: column; }
+  .hero6 .hero6-grid { flex: 1 1 auto; justify-content: space-between; padding-top: 0 !important; padding-bottom: 0 !important; }
+  .hero6-art { width: 100% !important; max-width: none !important; margin: 16px 0 0 !important; padding: 0 !important; }
+  .hero6-art .art3d { transform: none !important; }
+  .hero6-art .photo6 { aspect-ratio: 1 / 1 !important; rotate: 0deg !important; transform: none !important; border-radius: 14px; width: 100%; }
+  .hero6-art .photo6 img { object-position: 50% 18%; }
+  .hero6-art .otw-big { left: 12px !important; bottom: 12px !important; transform: none; }
+  .about6, .work6, .road6, .contact6 { min-height: 100svh; box-sizing: border-box; }
+}
