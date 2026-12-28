@@ -1613,3 +1613,23 @@ html { scroll-padding-top: 0; }
   .hero6-art .otw-big { left: 12px !important; bottom: 12px !important; transform: none; }
   .about6, .work6, .road6, .contact6 { min-height: 100svh; box-sizing: border-box; }
 }
+
+/* v9.3 Phones only: About photo after the two education cards; tighter cards */
+@media (max-width: 600px) {
+  .about6-grid { display: flex !important; flex-direction: column; gap: 0; }
+  .about6-copy { display: contents; }
+  .about6 .about-title { order: 1; }
+  .about6 .about-intro { order: 2; }
+  .about6 .bento.two { order: 3; margin-top: 22px; gap: 10px; width: 100%; align-self: stretch; }
+  .about6 .about-photo { order: 4; margin-top: 14px; width: 100%; }
+  .bento.two .bw.edu { min-height: 0 !important; padding: 16px 18px !important; gap: 4px; border-radius: 16px; }
+  .bento.two .bw.edu .bw-top { min-height: 0; display: flex !important; flex-wrap: nowrap !important; flex-direction: row !important; align-items: center; justify-content: space-between; width: 100%; }
+  .bento.two .bw.edu b { margin-top: 8px; font-size: 21px; }
+  .bento.two .bw.edu .bw-s { font-size: 14.5px; }
+  .bento.two .bw.edu .bw-s:empty, .bento.two .bw-rust .bw-s { display: none; }
+  .bento.two .bw.edu .bw-logo { position: static !important; width: 36px !important; height: 36px !important; flex: none; margin-left: auto; }
+  .bento.two .bw.edu .bw-top { padding-right: 0 !important; }
+  .bw-pills { position: static !important; margin-top: 10px; }
+  .bw-pills .bw-date, .bw-summa { padding: 6px 12px; font-size: 12px; }
+}
+@media (max-width: 600px) { .gantt .g-badge { display: none !important; } }
