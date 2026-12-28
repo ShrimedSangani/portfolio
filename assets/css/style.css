@@ -1588,3 +1588,6 @@ html { scroll-padding-top: 0; }
 .about-photo img { object-position: 8% 50%; }
 .about-photo:has(img) { border: 0; }
 @media (max-width: 600px) { .about-photo:has(img) { display: block; min-height: 0; height: auto; aspect-ratio: 4 / 3; } }
+/* v9.0 About photo: show the supplied crop whole (frame takes the photo's shape) */
+.about-photo:has(img) { height: auto !important; min-height: 0 !important; aspect-ratio: 1316 / 1080; align-self: center; }
+.about-photo img { object-position: 50% 50%; }
