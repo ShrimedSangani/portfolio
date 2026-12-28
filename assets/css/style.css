@@ -1642,3 +1642,13 @@ html { scroll-padding-top: 0; }
 .contact6 .foot6-bar { justify-content: flex-end; border-top: 0; padding-top: 0; }
 @media (max-width: 960px) { .contact6 .foot6-bar { justify-content: center; } }
 @media (max-width: 600px) { .gantt .g-bar .g-when { margin-left: auto !important; } }
+/* v9.7 Contact arrow: centered in the empty space below the content (laptop); tighter bottom (phone) */
+@media (min-width: 601px) {
+  #contact.contact6::before { content: ""; flex: 1 1 0; }
+  #contact.contact6 .ct6-grid { flex: 0 0 auto; margin-top: 0; margin-bottom: 0; }
+  #contact.contact6 .foot6-bar { flex: 1 1 0; margin-top: 0 !important; padding: 0 !important; justify-content: center !important; align-items: center; }
+}
+@media (max-width: 600px) {
+  #contact.contact6 { min-height: 0 !important; padding-bottom: 28px !important; }
+  #contact.contact6 .foot6-bar { margin-top: 28px !important; padding: 0 !important; }
+}
