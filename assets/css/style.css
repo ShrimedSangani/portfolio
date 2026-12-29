@@ -1652,3 +1652,28 @@ html { scroll-padding-top: 0; }
   #contact.contact6 { min-height: 0 !important; padding-bottom: 28px !important; }
   #contact.contact6 .foot6-bar { margin-top: 28px !important; padding: 0 !important; }
 }
+/* v9.8 Laptop journey: date pill on the short bars (Humanscale, Penn), under the text */
+@media (min-width: 601px) {
+  .gantt .g-yellow, .gantt .g-next-bar { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 10px; row-gap: 6px; align-items: center; align-content: center; }
+  .gantt .g-yellow .g-ico, .gantt .g-next-bar .g-ico { grid-row: 1 / span 2; grid-column: 1; align-self: center; }
+  .gantt .g-yellow .g-txt, .gantt .g-next-bar .g-txt { grid-column: 2; grid-row: 1; }
+  .gantt .g-yellow .g-when, .gantt .g-next-bar .g-when { grid-column: 2; grid-row: 2; justify-self: start; margin-left: 0; padding: 4px 10px; font-size: clamp(10px, 0.75vw, 12px); }
+}
+/* v9.9 Contact widgets: keep labels inside on smaller laptops */
+@media (min-width: 961px) and (max-width: 1500px) {
+  .contact6 .wdg { padding: 10px 12px 10px 10px; gap: 9px; }
+  .contact6 .wdg-ico { width: 34px; height: 34px; }
+  .contact6 .wdg-go { display: none; }
+  .contact6 .wdg-txt b { font-size: 14.5px; }
+}
+@media (min-width: 961px) and (max-width: 1600px) {
+  .contact6 .wdg { padding: 10px 12px 10px 10px; gap: 9px; }
+  .contact6 .wdg-ico { width: 34px; height: 34px; }
+  .contact6 .wdg-go { display: none; }
+  .contact6 .wdg-txt small { letter-spacing: 0.04em; }
+}
+@media (min-width: 961px) and (max-width: 1150px) { .contact6 .wdg-txt small { display: none; } .contact6 .wdg-txt b { font-size: 13.5px; } }
+@media (min-width: 961px) and (max-width: 1150px) { .contact6 .wdg { padding: 8px 8px 8px 8px; gap: 7px; } .contact6 .wdg-ico { width: 28px; height: 28px; } }
+/* v10.0 Project cards: year bubble on the right */
+.card6 .c6-res { left: auto !important; right: 12px; }
+@media (max-width: 960px) { .card6 .c6-res { right: 8px; } }
